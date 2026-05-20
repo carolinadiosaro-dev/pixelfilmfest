@@ -1,0 +1,135 @@
+html{
+  background-color: #dcc9a3;
+}
+h1{
+  background-color: #f2e8d5;
+  text-align: center;
+}
+header{
+  background-color: #dcc9a3;
+  height: 110px;
+  text-align: center;
+}
+header img{
+  width: 15%;
+
+}
+.mainmenu{
+  background-color: #f2e8d5;
+  height: 25px;
+}
+.mainmenu ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.mainmenu ul li{
+  margin-right: 10px;
+}
+.mainmenu a {
+  text-decoration: none;
+  color: black;
+}
+.camara{
+  width: 150%;
+}
+#tirilla{
+  width: 250px;
+  margin-top: 20px;
+}
+.titulo{
+  color: #b85429;
+  font-size: 40px;
+  text-align: center;
+}
+#titulodos{
+  font-size: 60px;
+  text-align: center;
+}
+#titulotres{
+  font-size: 40px;
+  text-align: center;
+}
+.info {
+  font-size: 25px;
+}
+.inicio {
+  display: flex; 
+  justify-content:space-between;
+  align-items: center; 
+  width: 100%;
+  gap: 30px;
+}
+#logo {
+  width: 15%;
+}
+#programacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 50px;
+  justify-content: center;
+  padding: 20px;
+}
+#programacion h1 {
+  flex: 0 0 100%;
+  text-align: center;
+}
+#programacion p{
+  font-size: 22px;
+}
+#entrada{
+  width: 35%;
+}
+.entradas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 17px;
+}
+.entradas h1 {
+  flex: 0 0 100%;
+  text-align: center;
+}
+.entradas p {
+  width: 60%;
+  margin-left: 5%;
+  text-align: left;
+  font-size: 22px;
+}
+.invitados {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.invitados h1 {
+  width: 100%; 
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.invitados article {
+  text-align: center;
+  width: 20%;      
+  min-width: 180px; 
+}
+
+.invitados img {
+  width: 100%;
+ 
+  aspect-ratio: 4 / 5; 
+  
+
+  object-fit: cover; 
+  
+ 
+  object-position: top center; 
+  
+  border-radius: 10px;
+  display: block;
+}
